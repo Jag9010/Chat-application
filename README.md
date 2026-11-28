@@ -2,8 +2,9 @@
 
 > A production-deployed, full-stack chat application built with Spring Boot, WebSocket (STOMP), and MongoDB Atlas. Supports private messaging, group chats, file sharing, and live online-user tracking.
 
-**Live Demo:** [https://websocket-chat-app-1-u0se.onrender.com](https://websocket-chat-app-1-u0se.onrender.com)  
-**GitHub:** [https://github.com/vankayalaJAGAN7/websocket-chat-app](https://github.com/vankayalaJAGAN7/websocket-chat-app)
+**GitHub:** [git clone https://github.com/Jag9010/websocket-chat-app.git
+cd websocket-chat-app
+](https://github.com/Jag9010/Chat-application.git)
 
 ---
 
@@ -134,8 +135,9 @@ The chat domain maps naturally to documents — messages, rooms, and users all h
 
 ```bash
 # 1. Clone
-git clone https://github.com/vankayalaJAGAN7/websocket-chat-app.git
+git clone git clone https://github.com/Jag9010/websocket-chat-app.git
 cd websocket-chat-app
+
 
 # 2. Set MongoDB URI in src/main/resources/application.yml
 spring:
@@ -180,9 +182,8 @@ Render builds the Docker image and deploys on every push to `main`.
 
 ## Author
 
-**JAGAN Vankayala**  
+**JAGAN KUMAR**  
 B.Tech — IIIT Vadodara  
-[github.com/vankayalaJAGAN7](https://github.com/vankayalaJAGAN7)
 
 ---
 
